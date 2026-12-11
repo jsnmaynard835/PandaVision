@@ -280,10 +280,11 @@ https://op-flashcon-digdayahd-1.dens.tv/s/s39/index.m3u8
 
 #EXTINF:-1 tvg-id="KidsTV.id" group-title="Anak-anak" ch-number="45" tvg-logo="https://www.visionplus.id/images/repository/623/623-LOGO-m.png",Kids TV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://dsgtq5sngxkde.cloudfront.net/kidstv/index.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=56
+https://d2fju9wjtramfs.cloudfront.net/live/str0/kidstv/dash/kidstv.mpd
 
 #EXTINF:-1 tvg-id="Info.Guide.Dummy.us" group-title="Anak-anak" ch-number="46" tvg-logo="https://pic.dens.tv/tv_183x174/1796789656_square.jpg",Golden Eagle Cartoon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
